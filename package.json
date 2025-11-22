@@ -1,0 +1,14 @@
+{
+  "name": "testar-webhooks",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "loce-zap": "^0.2.2"
+  }
+}
