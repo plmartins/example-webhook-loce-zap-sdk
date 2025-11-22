@@ -2,7 +2,7 @@
 const express = require('express');
 const { LoceZap } = require('loce-zap');
 
-const apiKey = 'lz_3cd3c3e612ac71afd6730cd6113e0158121f303d6557ea27d040c0513e743a39';
+const apiKey = process.env.LOCE_ZAP_API_KEY;
 const port = process.env.PORT || 3000;
 
 if (!apiKey) {
